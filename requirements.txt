@@ -1,0 +1,9 @@
+# Para instalar torch/torchvision en CPU (más liviano, sin CUDA):
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+fastapi
+uvicorn
+pillow
+torch
+torchvision
+transformers
+safetensors
